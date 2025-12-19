@@ -1,0 +1,5 @@
+pyrogram
+tgcrypto
+
+'''cd filebot
+python bot.py'''
